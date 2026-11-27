@@ -1,0 +1,9 @@
+Metrik Evaluasi Klasifikasi,Testing Set (288 Sampel Uji),5-Fold Cross-Validation (1.440 Sampel)
+Total Sampel Benar,231 / 288 sampel,1168 / 1440 sampel
+Akurasi Klasifikasi (Accuracy),80.21%,81.11%
+Rata-rata Presisi (Macro Precision),79.93%,80.47%
+Rata-rata Recall (Macro Recall),79.79%,80.86%
+Rata-rata F1-Score (Macro F1),79.56%,80.61%
+Presisi Terbobot (Weighted Precision),81.30%,81.18%
+Recall Terbobot (Weighted Recall),80.21%,81.11%
+F1-Score Terbobot (Weighted F1),80.48%,81.10%
