@@ -1,0 +1,3 @@
+[submodule "src/1-project/klasifikasi_citra"]
+	path = src/1-project/klasifikasi_citra
+	url = https://github.com/IlhamInsight/proyek_sain_data.git
