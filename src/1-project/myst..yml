@@ -28,10 +28,6 @@ project:
     - file: src/1-project/UTS/business_understading.md
     - file: src/1-project/UTS/data_preparation.md
     - file: src/1-project/UTS/data_understanding.md
-    - file: src/1-project/klasifikasi_citra/src/5-klasifikasi_citra/1-business_understanding/1-business.md
-    - file: src/1-project/klasifikasi_citra/src/5-klasifikasi_citra/2-data_understanding/1-data_understanding.ipynb
-    - file: src/1-project/klasifikasi_citra/src/5-klasifikasi_citra/3-data_preparation/1-data_preparation.ipynb
-    - title: Pengolahan Suara
 
 
   # github:
